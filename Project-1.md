@@ -1,0 +1,58 @@
+# Epsilon
+
+## Project Overview
+
+This project provides a user interface to view the Reflectivity plots for various regions in the US for a given Date and Time. It allows users to login with their Google account and search history for each user is maintained for faster data retrieval of recent searches. It makes use of distributed systems architecture containerized using Docker dealing with Micro-services written in different programming languages.
+
+### Tech Stack Used:
+1. Front-End: React.JS
+2. Back-End: Java, Python, JavaScript (Node.js)
+3. Database: MongoDB, PostgreSQL, Redis 
+
+## Napkin Diagram
+
+![](https://github.com/airavata-courses/epsilon/blob/11ad3a66b025ef8ef29272c80caebdcf6502f909/Documentation/Napkin%20Diagram.jpeg)
+
+## Architecture Diagram
+
+![](https://github.com/airavata-courses/epsilon/blob/11ad3a66b025ef8ef29272c80caebdcf6502f909/Documentation/Architecture%20Diagram.jpeg)
+
+## Dependencies
+1. [Docker](https://www.docker.com/products/docker-desktop)
+
+## Steps to Implement and run:
+### All dependencies stated above should be installed before performing the below steps
+
+1. Create a folder named - epsilon <br/>
+&nbsp;&nbsp; 1.1 cd epsilon <br/>
+2. git clone https://github.com/airavata-courses/epsilon.git docker <br/>
+&nbsp;&nbsp; 2.1 cd docker <br/>
+&nbsp;&nbsp; 2.2 git checkout homework1-release-docker-comp <br/>
+3. docker-compose up --build -d reactui <br/>
+&nbsp;&nbsp; 3.1 sh migrate.sh <br/>
+
+## Steps to replicate the Code
+
+1. Create a folder - epsilon <br/>
+&nbsp;&nbsp; 1.1 cd epsilon </br>
+2. git clone https://github.com/airavata-courses/epsilon.git ui-react <br/>
+&nbsp;&nbsp; 2.1 cd ui-react <br/>
+&nbsp;&nbsp; 2.2 git checkout homework1-release-ui-react <br/>
+3. git clone https://github.com/airavata-courses/epsilon.git epsilon-api-gtw <br/>
+&nbsp;&nbsp; 3.1 cd epsilon-api-gtw <br/>
+&nbsp;&nbsp; 3.2 git checkout homework1-release-api-gtw <br/>
+4. git clone https://github.com/airavata-courses/epsilon.git msvc-node <br/>
+&nbsp;&nbsp; 4.1 cd msvc-node <br/>
+&nbsp;&nbsp; 4.2 git checkout homework1-release-msvc-node <br/>
+5. git clone https://github.com/airavata-courses/epsilon.git msvc-python <br/>
+&nbsp;&nbsp; 5.1 cd msvc-python <br/>
+&nbsp;&nbsp; 5.2 git checkout homework1-release-msvc-python <br/>
+6. git clone https://github.com/airavata-courses/epsilon.git msvc-users <br/>
+&nbsp;&nbsp; 6.1 cd msvc-users <br/>
+&nbsp;&nbsp; 6.2 git checkout homework1-release-msvc-users <br/>
+7. git clone https://github.com/airavata-courses/epsilon.git msvc-java <br/>
+&nbsp;&nbsp; 7.1 cd msvc-java <br/>
+&nbsp;&nbsp; 7.2 git checkout homework1-release-msvc-java <br/>
+8. git clone https://github.com/airavata-courses/epsilon.git docker-compose <br/>
+&nbsp;&nbsp; 8.1 cd docker-compose <br/>
+&nbsp;&nbsp; 8.2 git checkout homework1-release-docker-compose <br/>
