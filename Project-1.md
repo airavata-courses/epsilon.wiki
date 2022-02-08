@@ -29,8 +29,8 @@ This project provides a user interface to view the Reflectivity plots for variou
 &nbsp;&nbsp; 2.1 cd docker <br/>
 &nbsp;&nbsp; 2.2 git checkout homework1-release-docker-comp <br/>
 3. docker-compose up --build -d reactui <br/>
-&nbsp;&nbsp; 3.1 sh migrate.sh <br/>
-4. After completing the above steps <br/>
+4. sh migrate.sh <br/>
+5. After completing the above steps <br/>
 [Click to use Epsilon](http://localhost:20001/)
 
 ## Steps to replicate the Project:
