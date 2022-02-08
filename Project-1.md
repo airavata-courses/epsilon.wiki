@@ -31,7 +31,7 @@ This project provides a user interface to view the Reflectivity plots for variou
 3. Run "docker-compose up --build -d reactui" <br/>
 4. Run "sh migrate.sh" <br/>
 5. After completing the above steps <br/>
-[Click to use Epsilon](http://localhost:20001/)
+[Click on this to use Epsilon](http://localhost:20001/)
 
 ## Steps to replicate the Project:
 
