@@ -24,19 +24,19 @@ This project provides a user interface to view the Reflectivity plots for variou
 #### All dependencies stated above should be installed before performing the below steps
 
 1. Create a folder named - epsilon <br/>
-&nbsp;&nbsp; 1.1 cd epsilon <br/>
-2. git clone https://github.com/airavata-courses/epsilon.git docker <br/>
-&nbsp;&nbsp; 2.1 cd docker <br/>
-&nbsp;&nbsp; 2.2 git checkout homework1-release-docker-comp <br/>
-3. docker-compose up --build -d reactui <br/>
-4. sh migrate.sh <br/>
+&nbsp;&nbsp; 1.1 Open a terminal in the folder created above and run the commands below<br/>
+2. Run "git clone https://github.com/airavata-courses/epsilon.git docker" <br/>
+&nbsp;&nbsp; 2.1 Run "cd docker" <br/>
+&nbsp;&nbsp; 2.2 Run "git checkout homework1-release-docker-comp" <br/>
+3. Run "docker-compose up --build -d reactui" <br/>
+4. Run "sh migrate.sh" <br/>
 5. After completing the above steps <br/>
 [Click to use Epsilon](http://localhost:20001/)
 
 ## Steps to replicate the Project:
 
 1. Create a folder - epsilon <br/>
-&nbsp;&nbsp; 1.1 cd epsilon </br>
+&nbsp;&nbsp; 1.1 Open a terminal in the folder created above and run the commands below </br>
 2. git clone https://github.com/airavata-courses/epsilon.git ui-react <br/>
 &nbsp;&nbsp; 2.1 cd ui-react <br/>
 &nbsp;&nbsp; 2.2 git checkout homework1-release-ui-react <br/>
