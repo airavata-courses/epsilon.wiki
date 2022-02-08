@@ -32,6 +32,7 @@ This project provides a user interface to view the Reflectivity plots for variou
 4. Run "docker-compose up --build -d reactui" <br/>
 5.  For mac & Linux: Run "sh migrate.sh" <br/>
 For Windows, open git bash in the same folder and then Run "sh migrate.sh" <br/>
+Note: React UI takes time to load all resources from the docker image. Please wait for 5 minutes after this step before going to the next step.
 6. After completing the above steps <br/>
 [Click on this to use Epsilon](http://localhost:20001/)
 
