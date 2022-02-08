@@ -20,8 +20,8 @@ This project provides a user interface to view the Reflectivity plots for variou
 ## Dependencies
 1. [Docker](https://www.docker.com/products/docker-desktop)
 
-## Steps to Implement and run:
-### All dependencies stated above should be installed before performing the below steps
+## Steps to Run the Project:
+#### All dependencies stated above should be installed before performing the below steps
 
 1. Create a folder named - epsilon <br/>
 &nbsp;&nbsp; 1.1 cd epsilon <br/>
@@ -30,8 +30,10 @@ This project provides a user interface to view the Reflectivity plots for variou
 &nbsp;&nbsp; 2.2 git checkout homework1-release-docker-comp <br/>
 3. docker-compose up --build -d reactui <br/>
 &nbsp;&nbsp; 3.1 sh migrate.sh <br/>
+4. After completing the above steps <br/>
+[Click to use Epsilon](http://localhost:20001/)
 
-## Steps to replicate the Code
+## Steps to replicate the Project:
 
 1. Create a folder - epsilon <br/>
 &nbsp;&nbsp; 1.1 cd epsilon </br>
