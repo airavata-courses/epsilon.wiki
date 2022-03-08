@@ -11,7 +11,7 @@ Installing the project using Kubernetes:
   &nbsp;&nbsp;4.6. minikube tunnel<br/>
 5. Install artillery io on your machine - [Artillery](https://www.artillery.io/docs/guides/guides/command-line)
 6. In another bash terminal do the following:<br/>
-  &nbsp;&nbsp;6.1. cd docker-common
-  &nbsp;&nbsp;6.2. cd load_test_scripts
-  &nbsp;&nbsp;6.3. artillery run --output user-testing.json {file of your choice from the folder}
-  &nbsp;&nbsp;6.4. artillery report user-testing.json
+  &nbsp;&nbsp;6.1. cd docker-common<br/>
+  &nbsp;&nbsp;6.2. cd load_test_scripts<br/>
+  &nbsp;&nbsp;6.3. artillery run --output user-testing.json {file of your choice from the folder}<br/>
+  &nbsp;&nbsp;6.4. artillery report user-testing.json<br/>
