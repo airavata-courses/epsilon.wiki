@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project provides a user interface to view the Reflectivity plots for various regions in the US for a given Date and Time and plots for NASA MERRA Data Exploration. It asks the users to select between which data they want to visualiZe (Nexrad or NASA) It allows users to login with their Google account and search history for each user is maintained for faster data retrieval of recent searches. It makes use of distributed systems architecture containerized using Docker dealing with Micro-services written in different programming languages.
+This project provides a user interface to view the Reflectivity plots for various regions in the US for a given Date and Time and plots for NASA MERRA Data Exploration. It asks the users to select between which data they want to visualize (Nexrad or NASA) It allows users to login with their Google account and search history for each user is maintained for faster data retrieval of recent searches. It makes use of distributed systems architecture containerized using Docker dealing with Micro-services written in different programming languages.
 
 ## Tasks:
 
