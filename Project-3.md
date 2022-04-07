@@ -2,25 +2,22 @@
 
 ## Project Overview
 
-This project provides a user interface to view the Reflectivity plots for various regions in the US for a given Date and Time. It allows users to login with their Google account and search history for each user is maintained for faster data retrieval of recent searches. It makes use of distributed systems architecture containerized using Docker dealing with Micro-services written in different programming languages.
+This project provides a user interface to view the Reflectivity plots for various regions in the US for a given Date and Time and plots for NASA MERRA Data Exploration. It asks the users to select between which data they want to visualiZe (Nexrad or NASA) It allows users to login with their Google account and search history for each user is maintained for faster data retrieval of recent searches. It makes use of distributed systems architecture containerized using Docker dealing with Micro-services written in different programming languages.
 
 ### Tech Stack Used:
 1. Front-End: React.JS
 2. Back-End: Java, Python, JavaScript (Node.js)
 3. Database: MongoDB, PostgreSQL, Redis 
+4. CI/CD: Circle CI, Kubernetes, Docker
+5. Others: Apache Kafka
 
-## Napkin Diagram
-
-![](https://github.com/airavata-courses/epsilon/blob/11ad3a66b025ef8ef29272c80caebdcf6502f909/Documentation/Napkin%20Diagram.jpeg)
 
 ## Architecture Diagram
 
-![](https://github.com/airavata-courses/epsilon/blob/11ad3a66b025ef8ef29272c80caebdcf6502f909/Documentation/Architecture%20Diagram.jpeg)
-
-## Dependencies
-1. [Docker](https://www.docker.com/products/docker-desktop)
+![](https://github.com/airavata-courses/epsilon/blob/homework3-docker-comp-feature/ads%20architecture%20new.jpeg)
 
 ## Steps to Run the Project:
+Simply click on [this](http://epsilon.pbrmtech.co.in/) button
 #### All dependencies stated above should be installed before performing the below steps
 
 1. Create a folder named - epsilon <br/>
