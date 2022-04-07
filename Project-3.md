@@ -13,7 +13,7 @@ This project provides a user interface to view the Reflectivity plots for variou
 * Used Kubernetes to manage the deployments of our containers
 * Deployed our system on Jetstream2
 
-### Tech Stack Used:
+## Tech Stack Used:
 1. Front-End: React.JS
 2. Back-End: Java, Python, JavaScript (Node.js)
 3. Database: MongoDB, PostgreSQL, Redis 
