@@ -18,59 +18,42 @@ This project provides a user interface to view the Reflectivity plots for variou
 
 ## Steps to Run the Project:
 Simply click on [this](http://epsilon.pbrmtech.co.in/) button
-#### All dependencies stated above should be installed before performing the below steps
 
-1. Create a folder named - epsilon <br/>
-&nbsp;&nbsp; 1.1 Open a terminal in the folder created above and run the commands below<br/>
-2. Run "git clone https://github.com/airavata-courses/epsilon.git docker" <br/>
-&nbsp;&nbsp; 2.1 Run "cd docker" <br/>
-&nbsp;&nbsp; 2.2 Run "git checkout homework1-release-docker-comp" <br/>
-3. Open Docker Desktop
-4. Run "docker-compose up --build -d reactui" <br/>
-5.  For mac & Linux: Run "sh migrate.sh" <br/>
-For Windows, open git bash in the same folder and then Run "sh migrate.sh" <br/>
-Note: React UI takes time to load all resources from the docker image. Please wait for 5 minutes after this step before going to the next step.
-6. After completing the above steps <br/>
-[Click on this to use Epsilon](http://localhost:20001/)
+## Steps to setup worker node on Jetstream
+
+``` #!/bin/bash
+
+sudo swapoff -a
+sudo apt install apt-transport-https ca-certificates curl software-properties-common
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+sudo apt update
+sudo apt install docker-ce docker-ce-cli containerd.io
+systemctl status docker
+
+sudo bash -c 'cat > /etc/docker/daemon.json <<EOF
+{
+   "exec-opts": ["native.cgroupdriver=systemd"],
+   "log-driver": "json-file",
+   "log-opts": {
+   "max-size": "100m"
+   },
+   "storage-driver": "overlay2"
+   }
+   EOF'
+
+sudo mkdir -p /etc/systemd/system/docker.service.d
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+systemctl status docker
+sudo apt-get update && sudo apt-get install -y apt-transport-https curl
+curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+sudo bash -c "cat <<EOF >/etc/apt/sources.list.d/kubernetes.list
+deb https://apt.kubernetes.io/ kubernetes-xenial main
+EOF"
 
 
-## Dependencies needed to clone the entire project
-1. MongoDB - Running on Port 27017
-2. Conda - https://anaconda.org/conda-forge/arm_pyart
-3. PostgreSQL - Running on Port 5432
-4. Redis - Running on Port 6379
+sudo apt-get update
+sudo apt-get install -y kubelet kubeadm kubectl
 
-# Please note the recommended way to run the project is through Docker Compose mentioned above.
-
-## Steps to replicate the Project:
-
-1. Create a folder - epsilon <br/>
-&nbsp;&nbsp; 1.1 Open a terminal in the folder created above and run the commands below </br>
-2. git clone https://github.com/airavata-courses/epsilon.git ui-react <br/>
-&nbsp;&nbsp; 2.1 cd ui-react <br/>
-&nbsp;&nbsp; 2.2 git checkout homework1-release-ui-react <br/>
-&nbsp;&nbsp; 2.3 npm install <br/>
-&nbsp;&nbsp; 2.4 npm start <br/>
-3. git clone https://github.com/airavata-courses/epsilon.git epsilon-api-gtw <br/>
-&nbsp;&nbsp; 3.1 cd epsilon-api-gtw <br/>
-&nbsp;&nbsp; 3.2 git checkout homework1-release-api-gtw <br/>
-&nbsp;&nbsp; 3.3 npm run prod <br/>
-4. git clone https://github.com/airavata-courses/epsilon.git msvc-node <br/>
-&nbsp;&nbsp; 4.1 cd msvc-node <br/>
-&nbsp;&nbsp; 4.2 git checkout homework1-release-msvc-node <br/>
-&nbsp;&nbsp; 4.3 npm run prod <br/>
-5. git clone https://github.com/airavata-courses/epsilon.git msvc-python <br/>
-&nbsp;&nbsp; 5.1 cd msvc-python <br/>
-&nbsp;&nbsp; 5.2 git checkout homework1-release-msvc-python <br/>
-&nbsp;&nbsp; 5.3 pip install requirements.txt <br/>
-&nbsp;&nbsp; 5.3 python manage.py runserver <br/>
-6. git clone https://github.com/airavata-courses/epsilon.git msvc-users <br/>
-&nbsp;&nbsp; 6.1 cd msvc-users <br/>
-&nbsp;&nbsp; 6.2 git checkout homework1-release-msvc-users <br/>
-&nbsp;&nbsp; 6.3 npm run prod <br/>
-7. git clone https://github.com/airavata-courses/epsilon.git msvc-java <br/>
-&nbsp;&nbsp; 7.1 cd msvc-java <br/>
-&nbsp;&nbsp; 7.2 git checkout homework1-release-msvc-java <br/>
-8. git clone https://github.com/airavata-courses/epsilon.git docker-compose <br/>
-&nbsp;&nbsp; 8.1 cd docker-compose <br/>
-&nbsp;&nbsp; 8.2 git checkout homework1-release-docker-compose <br/>
+sudo apt-mark hold kubelet kubeadm kubectl ```
