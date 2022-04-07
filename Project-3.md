@@ -4,6 +4,15 @@
 
 This project provides a user interface to view the Reflectivity plots for various regions in the US for a given Date and Time and plots for NASA MERRA Data Exploration. It asks the users to select between which data they want to visualiZe (Nexrad or NASA) It allows users to login with their Google account and search history for each user is maintained for faster data retrieval of recent searches. It makes use of distributed systems architecture containerized using Docker dealing with Micro-services written in different programming languages.
 
+## Tasks:
+
+* Data Ingestion, Conversion & Storage of NASA MERRA Data
+* Used messaging queue with support for multiple consumers
+* Containerized each microservice using Docker
+* Able to trigger builds and live deployments through GitHub
+* Used Kubernetes to manage the deployments of our containers
+* Deployed our system on Jetstream2
+
 ### Tech Stack Used:
 1. Front-End: React.JS
 2. Back-End: Java, Python, JavaScript (Node.js)
