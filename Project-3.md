@@ -18,7 +18,7 @@ This project provides a user interface to view the Reflectivity plots for variou
 2. Back-End: Java, Python, JavaScript (Node.js)
 3. Database: MongoDB, PostgreSQL, Redis 
 4. CI/CD: Circle CI, Kubernetes, Docker
-5. Others: Apache Kafka
+5. Others: Apache Kafka, Zookeeper
 
 
 ## Architecture Diagram
