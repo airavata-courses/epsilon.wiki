@@ -75,10 +75,10 @@ sudo apt-mark hold kubelet kubeadm kubectl
 ```
 
 ## Release Branches for Homework 3
-API-GTW: hw3-release-api-gtw
-MSVC-NASA: hw3-release-msvc-nasa-python
-MSVC-PYTHON: hw3-release-msvc-python
-MSVC-USERS: hw3-release-msvc-users
-REACT-UI: hw3-release-ui-react
-MSVC-NODE: hw3-release-msvc-node
-MSVC-JAVA: hw3-release-java
+API-GTW: hw3-release-api-gtw <br/>
+MSVC-NASA: hw3-release-msvc-nasa-python <br/>
+MSVC-PYTHON: hw3-release-msvc-python <br/>
+MSVC-USERS: hw3-release-msvc-users <br/>
+REACT-UI: hw3-release-ui-react <br/>
+MSVC-NODE: hw3-release-msvc-node <br/>
+MSVC-JAVA: hw3-release-java <br/>
