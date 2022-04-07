@@ -71,7 +71,8 @@ EOF"
 sudo apt-get update
 sudo apt-get install -y kubelet kubeadm kubectl
 
-sudo apt-mark hold kubelet kubeadm kubectl ```
+sudo apt-mark hold kubelet kubeadm kubectl 
+```
 
 ## Release Branches for Homework 3
 API-GTW: hw3-release-api-gtw
