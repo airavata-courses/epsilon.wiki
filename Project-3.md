@@ -26,7 +26,7 @@ This project provides a user interface to view the Reflectivity plots for variou
 ![](https://github.com/airavata-courses/epsilon/blob/homework3-docker-comp-feature/ads%20architecture%20new.jpeg)
 
 ## Flow
-1. Push Commits to Github branches (CI/CD setup only for Release branches of hw3)
+1. Push Commits to Github branches (CI/CD setup filtered for Release branches of hw3)
 2. Circle CI configured on Specific branches will listen to the changes and will then do Docker build and Docker Push
 3. Circle CI will do SSH on Master node and will trigger Kubernetes Scripts
 4. Kubernetes will then deploy latest Images on the server
