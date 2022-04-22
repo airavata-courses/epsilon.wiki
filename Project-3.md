@@ -82,3 +82,11 @@ MSVC-USERS: hw3-release-msvc-users <br/>
 REACT-UI: hw3-release-ui-react <br/>
 MSVC-NODE: hw3-release-msvc-node <br/>
 MSVC-JAVA: hw3-release-java <br/>
+
+## Solving the Thundering Herd Problem: Handle many concurrent requests!
+Solution: Caching
+
+We implemented this as a helper for the Kafka queue. 
+Whenever a request hits the server a Redis key is created for the same and then it is pushed to the Kafka Queue for other services to process it.
+If many similar requests come at the same time, they would simply read the state of the process from the Redis cache and start long polling on the frontend. This will basically help us to avoid the backend processing the same requests and delivering it via cache.
+We had tested the caching system with the NEXRAD data as well and the results with caching on and off were published the Project 2. 
