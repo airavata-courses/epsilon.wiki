@@ -1,1 +1,1 @@
-This is Project 4
+Login to the instance where you were assigned a public domain. (public domain of the VM)
