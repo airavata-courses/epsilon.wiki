@@ -1,3 +1,5 @@
+## Installing Rancher Step 1
+
 Login to the instance where you were assigned a public domain. (public domain of the VM)
 
 
@@ -118,3 +120,8 @@ Our rancher is live on: https://js2-154-102.jetstream-cloud.org:32573/
 Lastly, Create password and you are ready to setup kubernetes cluster.
 Note: The username will be 'admin'.
 kubectl get all --all-namespaces
+
+## Custos Attaching Volumes to Worker Nodes
+
+
+## Setting up Kubernetes cluster using Rancher
