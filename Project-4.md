@@ -1,6 +1,6 @@
 # Epsilon
 
-## Installing Rancher Step 1
+##  Installing Rancher Step 1
 
 Login to the instance where you were assigned a public domain. (public domain of the VM)
 
