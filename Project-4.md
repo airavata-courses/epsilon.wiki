@@ -127,7 +127,50 @@ Lastly, Create password and you are ready to setup kubernetes cluster.
 Note: The username will be 'admin'.
 kubectl get all --all-namespaces
 
+
 ## Custos Attaching Volumes to Worker Nodes
+
+Step 0 - Create mount point directories
+
+sudo mkdir /bitnami
+sudo mkdir /bitnami/mysql
+sudo mkdir /bitnami/postgresql
+sudo mkdir /hashicorp
+sudo mkdir /hashicorp/consul
+
+Step 1 - Change /etc/fstab
+
+sudo vi /etc/fstab
+
+SCREEMSHOT-1
+
+Step 2 - Check if drive is present
+
+sudo fdisk -l
+
+Step 3 - Unmount drive
+
+sudo umount /media/volume/sdb
+sudo umount /media/volume/sdc
+sudo umount /media/volume/sdd
+
+Step 4 - Mount drive to path changed in /etc/fstab
+
+sudo mount -o noatime /dev/sdb /bitnami/mysql
+sudo mount -o noatime /dev/sdc /bitnami/postgresql
+sudo mount -o noatime /dev/sdd /hashicorp/consul
+
+Step 5 - Check if the volume is attached to the mount point directory set in Step 0
+
+df -h
+
+Step 6 - Restart the system at the end
+
+sudo reboot
+
+SCRENSHOT_2
+
+
 
 
 ## Setting up Kubernetes cluster using Rancher
