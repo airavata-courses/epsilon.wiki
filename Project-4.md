@@ -142,7 +142,7 @@ Step 1 - Change /etc/fstab
 
 sudo vi /etc/fstab
 
-SCREEMSHOT-1
+SCREENSHOT 1
 
 Step 2 - Check if drive is present
 
@@ -168,7 +168,7 @@ Step 6 - Restart the system at the end
 
 sudo reboot
 
-SCRENSHOT_2
+SCRENSHOT 2
 
 
 
