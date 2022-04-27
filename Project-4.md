@@ -1,6 +1,6 @@
 # Epsilon
 
-##  Installing Rancher Step 1
+## Installing Rancher Step 1
 
 Login to the instance where you were assigned a public domain. (public domain of the VM)
 
@@ -75,10 +75,10 @@ helm repo update
 
 And finally:
 
-## Replace the hostname with your hostname, email with your email.
+### Replace the hostname with your hostname, email with your email.
 helm install -n cattle-system rancher rancher/rancher --set hostname=<HOSTNAME> --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="<email_add> --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
 
-## Here is the command I will be running. Please change accordingly. 
+### Here is the command I will be running. Please change accordingly. 
 helm install -n cattle-system rancher rancher/rancher --set hostname=js2-154-102.jetstream-cloud.org --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="chgowt@iu.edu" --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
 
 You should get the below output:
@@ -103,13 +103,13 @@ There is a good chance that you get a certificate error when you try to access t
 Run the below commands to remove ingress-nginx.
 
  helm delete ingress-nginx -n ingress-nginx
-## Wait till all the resources of ingress-nginx are deleted. You can continuously ping with the below command to check if there are any resources available. 
+### Wait till all the resources of ingress-nginx are deleted. You can continuously ping with the below command to check if there are any resources available. 
 kubectl get all -n ingress-nginx
 
 And run the below command to install ingress-nginx
 
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
-## Wait till all the services are up of ingress-nginx. You can continuously check using the same command. 
+### Wait till all the services are up of ingress-nginx. You can continuously check using the same command. 
 kubectl get all -n ingress-nginx
 
 Now again find the node port using the above command. The node port might change since we re-installed the nginx-ingress service.
