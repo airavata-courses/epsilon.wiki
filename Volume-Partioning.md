@@ -51,5 +51,6 @@ sudo reboot
 ```
 
 ![Part 2 last screenshot](https://user-images.githubusercontent.com/84340281/166463586-033504e9-dd60-4680-ace9-80fa075a6444.jpeg)
-
+[Prev](https://github.com/airavata-courses/epsilon/wiki/Kubernetes-Clusters)
+[Next](https://github.com/airavata-courses/epsilon/wiki/Project-4)
 [Back](https://github.com/airavata-courses/epsilon/wiki/Project-4)
