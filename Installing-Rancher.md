@@ -5,15 +5,17 @@ Log in to the instance where you were assigned a public domain. (public domain o
 
 Copy the public key from your local machine to authorized keys in your remote machine.
 
+```
 To find the public key of your machine type in the below command
-```
+
 cat ~/.ssh/id_rsa.pub
-```
+
 Paste the content to the authorized keys file on your remote. (Run this on your remote machine)
-```
+
 vi ~/.ssh/authorized_keys
-```
+
 Paste the public key
+```
 
 
 
@@ -79,17 +81,13 @@ This will set up Helm, Rancher, cloudmon. It also setups Kubernetes secrets, and
 Login to the Jetstream VM. Run the below commands
 ```
 helm repo add rancher https://releases.rancher.com/server-charts/stable
-```
-```
 kubectl create namespace cattle-system
-```
-```
 helm repo update
 ```
 And finally:
 
-** Replace the hostname with your hostname, email with your email.**
 ```
+ Replace the hostname with your hostname, email with your email.
 helm install -n cattle-system rancher rancher/rancher --set hostname=<HOSTNAME> --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="<email_add> --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
 ```
 
@@ -102,10 +100,16 @@ Wait for sometime for the cluster to be started.
 
 4.2 Checking if everything is setup. After you run the below command you should see everything in running and completed state.
 
+```
+kubectl get all --all-namespaces
+```
+
 4.3 Accessing the rancher from the browser:
 After type in below command you should see inginx-ngress-controller with a type Load balancer. Get the node ports starting >30000.
 
+```
 kubectl get services  -n ingress-nginx
+```
 
 Try to access the URL https://your-domain-name:nodeport
 
@@ -115,17 +119,20 @@ There is a good chance that you get a certificate error when you try to access t
 
 Run the below commands to remove ingress-nginx.
 
+```
  helm delete ingress-nginx -n ingress-nginx
 **Wait till all the resources of ingress-nginx are deleted. You can continuously ping with the below command to check if there are any resources available. **
-
 kubectl get all -n ingress-nginx
+```
 
 And run the below command to install ingress-nginx
 
+```
 kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/cloud/deploy.yaml
 ** Wait till all the services are up of ingress-nginx. You can continuously check using the same command. **
 
 kubectl get all -n ingress-nginx
+```
 
 Now again find the node port using the above command. The node port might change since we re-installed the nginx-ingress service.
 
