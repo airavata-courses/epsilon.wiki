@@ -60,17 +60,20 @@ ansible_ssh_private_key_file=/Users/pramodbhakta/.ssh/id_rsa
 
 3. Open a terminal in the cloudman-boot folder. Create a virtual environment and activate it.
 
+```
 python -m venv cust-dev
 source cust-dev/bin/activate
 pip install ansible
+```
 
 And run the ansible playbook.
 
+```
 ansible-playbook -i inventory/sample.ini  playbook.yml  
+```
 
-This should take a good 5-10 mins to set everything. It is time to take a coffee break.
 
-This will setup Helm, Rancher, cloudmon. It also setups Kubernetes secrets, certificate setup. You should get the output something similar to this:
+This will set up Helm, Rancher, cloudmon. It also setups Kubernetes secrets, and certificate setup. You should get the output something similar to this:
 
 SCREENSHOT 1
 
