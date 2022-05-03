@@ -42,7 +42,7 @@ Repeat the above steps for the third VM. Your final dashboard should look someth
 
 <img width="1242" alt="Final Dashboard" src="https://user-images.githubusercontent.com/84340281/166455354-76c00c30-0e43-4388-b1c6-2d0f9a67bda5.png">
 
-Now, before proceeding to the next steps. We have created 3 partitions to all the VM's for setting up the Databases. We have adapted the write-up [Link](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) by Team CloudElves. 
+Now, before proceeding to the next steps. We have created 3 partitions to all the VM's for setting up the Databases. We have adapted the [write-up](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) by Team CloudElves. 
 
 
 
