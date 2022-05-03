@@ -42,6 +42,17 @@ Next run the following:
 ```
 bash <file-created-in-step-4>
 ```
-This will take some time. 
+6) This will take some time. But you should be logged into the master node directly. If not run the following:
+```
+ssh ubuntu@$IP
+sudo su
+```
+7) Test the cluster(You will need to be root)
+```
+kubectl get pods -A
+```
+The pods should be in a running state. 
+
+After this, you will need to do the volume partitioning again. You can follow our wiki or follow the original writeup from [Team CloudElves](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes).
 
 
