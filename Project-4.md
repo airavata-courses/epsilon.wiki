@@ -148,8 +148,8 @@ sudo mkdir /hashicorp/consul
 Step 1 - Change /etc/fstab
 
 sudo vi /etc/fstab
+![WIki2 SS 1](https://user-images.githubusercontent.com/84340281/166463446-6b4caf4b-3dc4-4d89-a211-aa83a0f21574.jpg)
 
-![Checketc](https://user-images.githubusercontent.com/84340281/166461125-242ec2f7-6297-4b16-9794-f8336c47197b.jpg)
 
 Step 2 - Check if drive is present
 
@@ -175,9 +175,7 @@ Step 6 - Restart the system at the end
 
 sudo reboot
 
-![checkafterrestart](https://user-images.githubusercontent.com/84340281/166461237-304ee18d-a18d-4220-9850-1cfc59ac10fb.jpg)
-
-
+![Part 2 last screenshot](https://user-images.githubusercontent.com/84340281/166463586-033504e9-dd60-4680-ace9-80fa075a6444.jpeg)
 
 
 ## Setting up Kubernetes cluster using Rancher
