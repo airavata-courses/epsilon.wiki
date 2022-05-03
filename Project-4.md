@@ -73,32 +73,28 @@ ansible-playbook -i inventory/sample.ini  playbook.yml
 ```
 
 
-This will set up Helm, Rancher, cloudmon. It also setups Kubernetes secrets, and certificate setup. You should get the output something similar to this:
-
-SCREENSHOT 1
+This will set up Helm, Rancher, cloudmon. It also setups Kubernetes secrets, and certificate setup.
 
 4. Setting up rancher
 
 Login to the Jetstream VM. Run the below commands
+```
 helm repo add rancher https://releases.rancher.com/server-charts/stable
+```
+```
 kubectl create namespace cattle-system
+```
+```
 helm repo update
-
+```
 And finally:
 
 ** Replace the hostname with your hostname, email with your email.**
-
+```
 helm install -n cattle-system rancher rancher/rancher --set hostname=<HOSTNAME> --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="<email_add> --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
+```
 
-** Here is the command I will be running. Please change accordingly. **
-
-helm install -n cattle-system rancher rancher/rancher --set hostname=js2-154-102.jetstream-cloud.org --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="chgowt@iu.edu" --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
-
-You should get the below output:
-
-SCREENSHOT 2
-
-Wait for a couple of mins for the cluster to be started.
+Wait for sometime for the cluster to be started.
 
 4.2 Checking if everything is setup. After you run the below command you should see everything in running and completed state.
 
