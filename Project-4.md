@@ -73,7 +73,10 @@ ansible-playbook -i inventory/sample.ini  playbook.yml
 ```
 
 
-This will set up Helm, Rancher, cloudmon. It also setups Kubernetes secrets, and certificate setup.
+This will set up Helm, Rancher, cloudmon. It also setups Kubernetes secrets, and certificate setup.You should get the output something similar to this:
+
+<img width="1149" alt="cloudman boot" src="https://user-images.githubusercontent.com/84340281/166464921-ab356138-8b47-43d9-acab-048c3e9a377c.png">
+
 
 4. Setting up rancher
 
@@ -93,6 +96,11 @@ And finally:
 ```
 helm install -n cattle-system rancher rancher/rancher --set hostname=<HOSTNAME> --set ingress.tls.source=letsEncrypt --set letsEncrypt.email="<email_add> --set letsEncrypt.environment="production" --set letsEncrypt.ingress.class=nginx --version 2.5.5
 ```
+
+You should get the below output:
+
+<img width="653" alt="rancher output" src="https://user-images.githubusercontent.com/84340281/166465113-d0cc24b5-8933-43ad-9ef6-6eeb82c656d3.png">
+
 
 Wait for sometime for the cluster to be started.
 
@@ -125,7 +133,8 @@ kubectl get all -n ingress-nginx
 
 Now again find the node port using the above command. The node port might change since we re-installed the nginx-ingress service.
 
-SCREENSHOT 3
+![nginx](https://user-images.githubusercontent.com/84340281/166465319-8da7c37d-c982-4bed-bd6e-55257697b06f.png)
+
 
 Try to access the URL again https://domainname:nodeport
 Our rancher is live on: https://js2-154-102.jetstream-cloud.org:32573/
