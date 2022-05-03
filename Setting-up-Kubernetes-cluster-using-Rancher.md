@@ -42,16 +42,8 @@ Repeat the above steps for the third VM. Your final dashboard should look someth
 
 <img width="1242" alt="Final Dashboard" src="https://user-images.githubusercontent.com/84340281/166455354-76c00c30-0e43-4388-b1c6-2d0f9a67bda5.png">
 
-Now, before proceeding to the next steps. We have created 3 partitions to all the VM's for setting up the Databases. We have followed the write up [Link](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) from Team CloudElves. Please follow that to attach volumes before proceeding to the next step.
+Now, before proceeding to the next steps. We have created 3 partitions to all the VM's for setting up the Databases. We have adapted the write-up [Link](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) by Team CloudElves. 
 
-There are some known Issues:
-
-If the first node has only etcd and control planes as roles. There are some DNS issues. This node was not able to resolve the domain name.
-
-![known issue](https://user-images.githubusercontent.com/84340281/166455439-f53285a5-e43d-4788-8b2a-4bacfabd3510.png)
-
-
-I was trying different combinations and observed that If I create the first node as all control,etcd and worker there is no such DNS isssue. I don’t know why this is working..:) The issue might be that when resolving the domain name to IP address it is only looking in the kubernetes DNS and not the global DNS. If you found a fix, please comment on this Issue-54.
 
 
 [Back](https://github.com/airavata-courses/epsilon/wiki/Project-4)
