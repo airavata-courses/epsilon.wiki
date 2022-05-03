@@ -53,6 +53,6 @@ kubectl get pods -A
 ```
 The pods should be in a running state. 
 
-After this, you will need to do the volume partitioning again. You can follow our wiki or follow the original writeup from [Team CloudElves](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes).
+After this, you will need to do the volume partitioning again. You can follow our [wiki](https://github.com/airavata-courses/epsilon/wiki/Volume-Partioning) or follow the original writeup from [Team CloudElves](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes).
 
 
