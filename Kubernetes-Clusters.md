@@ -45,5 +45,7 @@ Repeat the above steps for the third VM. Your final dashboard should look someth
 Now, before proceeding to the next steps. We have created 3 partitions to all the VM's for setting up the Databases. We have adapted the [write-up](https://github.com/airavata-courses/CloudElves/wiki/Homework-4:-Custos-Attaching-Volumes-to-Worker-Nodes) by Team CloudElves. 
 
 
-[Prev] [Next](https://github.com/airavata-courses/epsilon/wiki/Setting-up-Kubernetes-cluster-using-Rancher)
+[Prev](https://github.com/airavata-courses/epsilon/wiki/Installing-Rancher)                   [Next](https://github.com/airavata-courses/epsilon/wiki/Volume-Partioning)
+
+
 [Back](https://github.com/airavata-courses/epsilon/wiki/Project-4) 
