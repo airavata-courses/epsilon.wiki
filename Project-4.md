@@ -1,8 +1,8 @@
 # Epsilon
-
+> (Update) Issues with networking 
 ## Installing Rancher 
 
-Login to the instance where you were assigned a public domain. (public domain of the VM)
+Log in to the instance where you were assigned a public domain. (public domain of the VM)
 
 
 1. Setting up SSH:
