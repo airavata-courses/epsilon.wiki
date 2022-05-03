@@ -52,3 +52,6 @@ If the first node has only etcd and control planes as roles. There are some DNS 
 
 
 I was trying different combinations and observed that If I create the first node as all control,etcd and worker there is no such DNS isssue. I don’t know why this is working..:) The issue might be that when resolving the domain name to IP address it is only looking in the kubernetes DNS and not the global DNS. If you found a fix, please comment on this Issue-54.
+
+
+[Back](https://github.com/airavata-courses/epsilon/wiki/Project-4)
