@@ -12,5 +12,5 @@ Steps:
    * admin_password
 4) We have referred to the Python NoteBook provided by Isuru which can be found [here](https://colab.research.google.com/drive/1omnJwAiZiVY1JsMJEbHWUR2j7iP-PfxI#scrollTo=QocMnf3W7gLz)
 5) Change the above-mentioned variables in the code and run each cell to test functioning. 
-6) We created a python client using FastAPI to create APIs for each functionality provided in the notebook. [Link to Next Article]()
+6) We created a python client using FastAPI to create APIs for each functionality provided in the notebook. [Link to Next Article](https://github.com/airavata-courses/epsilon/wiki/Python-Client-for-Custos)
 7) Next we created a Load Testing plan on JMeter and tested it for a range of users. Test Results can be found [here]()
